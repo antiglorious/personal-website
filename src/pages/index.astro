@@ -1,0 +1,37 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+    <div class="layout-grid">
+      
+      <aside class="patch-panel">
+        <div class="brand">
+          <h2>SysAdmin</h2> </div>
+        
+             <nav class="wire-nav">
+          <a href="/" class="nav-item wire-1">Home</a>
+          <a href="/blog" class="nav-item wire-2">Blog</a>
+          <a href="/resume" class="nav-item wire-3">Resume</a>
+          <a href="/project-a" class="nav-item wire-4">Project Alpha</a>
+          <a href="/project-b" class="nav-item wire-5">Project Beta</a>
+          <a href="/project-c" class="nav-item wire-6">Project Charlie</a>
+          <a href="/project-d" class="nav-item wire-7">Project Delta</a>
+          <a href="/contact" class="nav-item wire-8">Contact</a>
+        </nav>
+      </aside>
+
+      <main class="content-window">
+        <slot /> </main>
+      
+    </div>
+  </body>
+</html>
